@@ -1,0 +1,52 @@
+Flask
+requests
+
+Facebook Messenger AI Bot - Commands & Folder Structure
+
+install 
+1. Create Project
+mkdir facebook-agent
+cd facebook-agent
+2. Create Virtual Environment
+python -m venv venv
+venv\Scripts\activate
+3. Install Packages
+pip install flask
+pip install requests
+pip install sentence-transformers
+pip install faiss-cpu
+pip install numpy
+pip install torch
+pip freeze > requirements.txt
+4. Open VS Code
+code .
+5. Folder Structure
+facebook-agent/
+│
+├── app.py
+├── build_database.py
+├── search.py
+├── knowledge_loader.py
+├── requirements.txt
+├── knowledge/
+│   └── company.txt
+├── database/
+│   ├── company.index
+│   └── chunks.pkl
+└── venv/
+
+6. Build Database
+python build_database.py
+7. Run Llama Server
+cd C:\llama-b9776-bin-win-cpu-x64
+llama-server.exe -m models\qwen2.5-1.5b-instruct-q2_k.gguf --host 127.0.0.1 --port 8080 -c 1024 -t 2
+8. Run Flask
+python app.py
+9. Start ngrok
+ngrok http 5000
+10. Meta Webhook
+Callback URL:
+https://<ngrok-url>/webhook
+
+Verify Token:
+My_Token

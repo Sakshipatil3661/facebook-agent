@@ -1,0 +1,69 @@
+Company Name: NeuralStream AgentiX Pvt Ltd
+
+About:
+NeuralStream AgentiX develops AI-powered automation solutions for businesses.
+
+Services:
+- Robotic Process Automation (RPA)
+- AI Chatbots
+- AI Agents
+- Intelligent Document Processing
+- OCR Automation
+- Computer Vision
+- WhatsApp Automation
+- Instagram Automation
+- Facebook Messenger Automation
+- Web Automation
+- Process Automation
+- Workflow Automation
+
+Products:
+- NeuroVision AI
+- AgentiX Platform
+
+Industries:
+Healthcare
+Education
+Manufacturing
+Retail
+Finance
+
+Working Hours:
+Monday to Saturday
+9:00 AM to 6:00 PM
+
+Location:
+Kolhapur, Maharashtra
+
+Email:
+info@neuralstream.com
+
+Website:
+https://www.neuralstreamagentix.com/
+https://neural-stream.com/
+
+FAQ
+
+Q: What services do you provide?
+A: We provide AI Automation, RPA, AI Chatbots, OCR, Computer Vision and AI Agents.
+
+Q: Do you provide AI chatbot development?
+A: Yes.
+
+Q: Do you develop WhatsApp bots?
+A: Yes.
+
+Q: Do you provide Facebook Messenger bots?
+A: Yes.
+
+Q: Do you provide Instagram automation?
+A: Yes.
+
+Q: What is RPA?
+A: Robotic Process Automation automates repetitive business tasks.
+
+Q: Do you provide internships?
+A: Yes.
+
+Q: How can I contact NeuralStream?
+A: Email us at info@neuralstream.com
